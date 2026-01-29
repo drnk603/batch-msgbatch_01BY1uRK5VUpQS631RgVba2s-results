@@ -1,4 +1,33 @@
 <!DOCTYPE html><html lang="de"><head>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://domain.com/#website",
+      "url": "https://domain.com",
+      "name": "domain"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://domain.com/#org",
+      "name": "domain",
+      "url": "https://domain.com"
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://domain.com/team.html",
+      "url": "https://domain.com/team.html",
+      "name": "domain",
+      "isPartOf": {
+        "@id": "https://domain.com/#website"
+      },
+      "inLanguage": "de"
+    }
+  ]
+}
+</script>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Unser Team – domain | Experten für exklusive Parfümerien</title>
@@ -12,36 +41,37 @@
   <link rel="stylesheet" href="style.css">
   <link rel="icon" type="image/png" href="/favicon.png">
   <link rel="apple-touch-icon" href="/apple-touch-icon.png">
- </head>
+   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+  <link rel="stylesheet" href="https://unpkg.com/aos@2.3.4/dist/aos.css">
+<link rel="stylesheet" href="./header-footer.css">
+</head>
  <body>
-  <header class="l-header">
-   <div class="l-container">
-    <nav class="c-nav" role="navigation" aria-label="Hauptnavigation">
-     <a href="/" class="c-logo" aria-label="DuftKultur" startseite\_=""> 
-      <svg width="150" height="40" viewBox="0" 0="" 150="" 40\_="" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-       <rect x="2" y="8" width="24" height="24" rx="12" fill="#D4AF37" opacity="0.3/">
-        <path d="M14" 12c17.866="" 12="" 21="" 15.134="" 19c21="" 22.866="" 17.866="" 26="" 14="" 26c10.134="" 7="" 19c7="" 10.134="" 12z\_="" stroke="#005F5F" stroke-width="2" fill="none/">
-         <circle cx="14" cy="19" r="3" fill="#D4AF37/"> <text x="32" y="26" font-family="Georgia," serif\_="" font-size="18" font-weight="700" fill="#005F5F">DuftKultur</text> </circle>
-        </path>
-       </rect>
-      </svg> 
-     </a>
-     <button type="button" class="c-nav__toggle" aria-controls="nav-menu" aria-expanded="false" aria-label="Menü" öffnen\_=""><span class="c-nav__toggle-line"></span> <span class="c-nav__toggle-line"></span> <span class="c-nav__toggle-line"></span></button>
-     <div class="c-nav__menu" id="nav-menu">
-      <ul class="c-nav__list">
-       <li class="c-nav__item"><a href="/" class="c-nav__link" aria-current="page">Startseite</a></li>
-       <li class="c-nav__item"><a href="about.html" class="c-nav__link">Über uns</a></li>
-       <li class="c-nav__item"><a href="services.html" class="c-nav__link">Dienstleistungen</a></li>
-       <li class="c-nav__item"><a href="team.html" class="c-nav__link">Team</a></li>
-       <li class="c-nav__item"><a href="contact.html" class="c-nav__link" c-nav__link--cta\_="">Kontakt</a></li>
+  <header class="dr-header" aria-label="Main header">
+  <div class="dr-header-inner">
+    <div class="dr-header-brand">
+      <div class="dr-logo" aria-label="DuftKultur logo">DuftKultur</div>
+    </div>
+    <button class="dr-header-burger" type="button" aria-label="Toggle navigation" aria-expanded="false" aria-controls="dr-header-menu">
+      <span class="dr-burger-bar"></span>
+      <span class="dr-burger-bar"></span>
+      <span class="dr-burger-bar"></span>
+    </button>
+    <nav class="dr-nav" aria-label="Main navigation">
+      <ul class="dr-nav-list" id="dr-header-menu">
+        <li class="dr-nav-item"><a class="dr-nav-link" href="./index.html">Home</a></li>
+        <li class="dr-nav-item"><a class="dr-nav-link" href="./about.html">About</a></li>
+        <li class="dr-nav-item"><a class="dr-nav-link" href="./contact.html">Contact</a></li>
+        <li class="dr-nav-item"><a class="dr-nav-link" href="./gdpr-rights.html">Gdpr rights</a></li>
+        <li class="dr-nav-item"><a class="dr-nav-link" href="./impressum.html">Impressum</a></li>
+        <li class="dr-nav-item"><a class="dr-nav-link" href="./services.html">Services</a></li>
+        <li class="dr-nav-item"><a class="dr-nav-link" href="./team.html">Team</a></li>
       </ul>
-     </div>
     </nav>
-   </div>
-  </header>
+  </div>
+</header>
   <main>
    <section class="l-section" style="background-image: linear-gradient(rgba(0, 102, 102, 0.85), rgba(0, 102, 102, 0.85)), url('https://images.unsplash.com/photo-1521737711867-e3b97375f902?w=1920&amp;h=800&amp;fit=crop&amp;q=80'); background-size: cover; background-position: center; background-repeat: no-repeat; background-attachment: fixed;" data-aos="fade-up">
-    <div class="l-container">
+    <div class="container">
      <nav aria-label="breadcrumb">
       <ol class="breadcrumb">
        <li class="breadcrumb-item"><a href="index.html">Startseite</a></li>
@@ -55,7 +85,7 @@
     </div>
    </section>
    <section class="l-section py-4 py-md-5" id="team-intro" style="scroll-margin-top: var(--header-h);" data-aos="fade-up">
-    <div class="l-container">
+    <div class="container">
      <div class="row align-items-center">
       <div class="col-12 col-lg-6 mb-4 mb-lg-0">
        <h2 class="h2 fw-bold mb-3">Unsere Philosophie</h2>
@@ -71,7 +101,7 @@
     </div>
    </section>
    <section class="l-section py-4 py-md-5" id="team-roles" style="background-color: #f5f5f5; scroll-margin-top: var(--header-h);" data-aos="fade-up">
-    <div class="l-container">
+    <div class="container">
      <div class="text-center mb-5">
       <h2 class="h2 fw-bold mb-3">Unser Expertenteam</h2>
       <p class="lead">Lernen Sie die Menschen kennen, die domain zu dem machen, was es ist</p>
@@ -189,7 +219,7 @@
     </div>
    </section>
    <section class="l-section py-4 py-md-5" id="team-achievements" style="background-image: linear-gradient(rgba(0, 102, 102, 0.90), rgba(0, 102, 102, 0.90)), url('https://images.unsplash.com/photo-1600880292203-757bb62b4baf?w=1920&amp;h=800&amp;fit=crop&amp;q=80'); background-size: cover; background-position: center; background-repeat: no-repeat; scroll-margin-top: var(--header-h);" data-aos="fade-up">
-    <div class="l-container">
+    <div class="container">
      <div class="text-center mb-5">
       <h2 class="h2 fw-bold mb-3" style="color: #D4AF37;">Unsere Erfolge</h2>
       <p class="lead" style="color: #ffffff;">Gemeinsam erreichte Meilensteine, die unsere Expertise unterstreichen</p>
@@ -237,7 +267,7 @@
     </div>
    </section>
    <section class="l-section py-4 py-md-5" id="team-contact" style="scroll-margin-top: var(--header-h);" data-aos="fade-up">
-    <div class="l-container">
+    <div class="container">
      <div class="text-center mb-5">
       <h2 class="h2 fw-bold mb-3">Kontaktieren Sie uns</h2>
       <p class="lead">Unser Team steht Ihnen für Fragen und individuelle Beratung zur Verfügung</p>
@@ -320,84 +350,53 @@
     </div>
    </section>
   </main>
-  <footer class="l-footer">
-   <div class="l-container">
-    <div class="row" g-4\_="">
-     <div class="col-12" col-md-4\_="">
-      <h3 class="c-footer__title">DuftKultur</h3>
-      <p class="c-footer__text">Ihre erste Adresse für exklusive Nischendüfte und professionelle Duftberatung in Deutschland.</p>
-      <div class="c-footer__social">
-       <a href="https://domain.com" class="c-footer__social-link" aria-label="Facebook"> 
-        <svg width="24" height="24" viewBox="0" 0="" 24="" 24\_="" fill="none" xmlns="http://www.w3.org/2000/svg">
-         <path d="M18" 2h15c13.6739="" 2="" 12.4021="" 2.52678="" 11.4645="" 3.46447c10.5268="" 4.40215="" 10="" 5.67392="" 7v10h7v14h10v22h14v14h17l18="" 10h14v7c14="" 6.73478="" 14.1054="" 6.48043="" 14.2929="" 6.29289c14.4804="" 6.10536="" 14.7348="" 6="" 15="" 6h18v2z\_="" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round/"> </path>
-        </svg> 
-       </a> <a href="https://domain.com" class="c-footer__social-link" aria-label="Instagram"> 
-        <svg width="24" height="24" viewBox="0" 0="" 24="" 24\_="" fill="none" xmlns="http://www.w3.org/2000/svg">
-         <rect x="2" y="2" width="20" height="20" rx="5" stroke="currentColor" stroke-width="2/">
-          <circle cx="12" cy="12" r="4" stroke="currentColor" stroke-width="2/">
-           <circle cx="17.5" cy="6.5" r="1.5" fill="currentColor/"> </circle>
-          </circle>
-         </rect>
-        </svg> 
-       </a>
+  <footer class="dr-footer" aria-label="Site footer">
+  <div class="dr-footer-inner">
+    <div class="dr-footer-main">
+      <div class="dr-footer-brand-block">
+        <div class="dr-footer-logo" aria-label="DuftKultur">DuftKultur</div>
+        <p class="dr-footer-disclaimer-text">The information provided on domain.com is for general informational purposes only and does not constitute professional advice. domain makes no representations or warranties of any kind, express or implied, about the completeness, accuracy, reliability, suitability, or availability of the information, products, or services on domain.com. Any reliance you place on such information is strictly at your own risk. domain shall not be liable for any loss or damage arising from the use of domain.com.</p>
       </div>
-     </div>
-     <div class="col-12" col-md-4\_="">
-      <h3 class="c-footer__title">Navigation</h3>
-      <ul class="c-footer__list">
-       <li class="c-footer__item"><a href="/" class="c-footer__link">Startseite</a></li>
-       <li class="c-footer__item"><a href="about.html" class="c-footer__link">Über uns</a></li>
-       <li class="c-footer__item"><a href="services.html" class="c-footer__link">Dienstleistungen</a></li>
-       <li class="c-footer__item"><a href="team.html" class="c-footer__link">Team</a></li>
-       <li class="c-footer__item"><a href="contact.html" class="c-footer__link">Kontakt</a></li>
-      </ul>
-     </div>
-     <div class="col-12" col-md-4\_="">
-      <h3 class="c-footer__title">Kontakt</h3>
-      <ul class="c-footer__list">
-       <li class="c-footer__item">
-        <svg width="16" height="16" viewBox="0" 0="" 16="" 16\_="" fill="none" xmlns="http://www.w3.org/2000/svg" class="c-footer__icon">
-         <path d="M14" 11.5v13.5c14.0008="" 13.6754="" 13.9594="" 13.8486="" 13.8793="" 14.0053c13.7992="" 14.162="" 13.6826="" 14.2978="" 13.5389="" 14.4016c13.3952="" 14.5054="" 13.2285="" 14.5743="" 13.0532="" 14.6027c12.8779="" 14.6311="" 12.699="" 14.6182="" 12.53="" 14.565c10.5619="" 13.9555="" 8.77147="" 12.8682="" 7.31="" 11.4c5.93507="" 10.0308="" 4.88634="" 8.35671="" 4.24="" 6.5c4.18688="" 6.33056="" 4.17406="" 6.15093="" 4.20266="" 5.97493c4.23126="" 5.79894="" 4.30041="" 5.63163="" 4.40475="" 5.48738c4.50909="" 5.34313="" 4.64544="" 5.22593="" 4.80285="" 5.14532c4.96026="" 5.06471="" 5.13407="" 5.02299="" 5.31="" 5.024h7.31c7.62464="" 5.02081="" 7.92908="" 5.13018="" 8.16991="" 5.33314c8.41074="" 5.5361="" 8.57118="" 5.8191="" 8.62="" 6.13c8.71199="" 6.7502="" 8.87677="" 7.35695="" 9.11="" 7.938c9.19073="" 8.14339="" 9.2062="" 8.36802="" 9.15435="" 8.58204c9.1025="" 8.79606="" 8.98599="" 8.98925="" 8.82="" 9.138l7.96="" 9.998c9.14599="" 11.4355="" 10.6875="" 12.9769="" 12.125="" 14.163l12.985="" 13.303c13.1338="" 13.137="" 13.327="" 13.0205="" 13.541="" 12.9686c13.755="" 12.9168="" 13.9796="" 12.9322="" 14.185="" 13.013c14.7661="" 13.2462="" 15.3728="" 13.411="" 15.993="" 13.503c16.3081="" 13.5524="" 16.5942="" 13.7161="" 16.798="" 13.9619c17.0017="" 14.2077="" 17.109="" 14.5184="" 17.102="" 14.837l14="" 11.5z\_="" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round/"> </path>
-        </svg>
-        <a href="tel:+493085472196" class="c-footer__link">+49 30 8547 2196</a>
-       </li>
-       <li class="c-footer__item">
-        <svg width="16" height="16" viewBox="0" 0="" 16="" 16\_="" fill="none" xmlns="http://www.w3.org/2000/svg" class="c-footer__icon">
-         <path d="M2.66667" 2.66669h13.3333c14.0667="" 2.66669="" 14.6667="" 3.26669="" 4.00002v12c14.6667="" 12.7334="" 14.0667="" 13.3334="" 13.3333="" 13.3334h2.66667c1.93333="" 1.33333="" 12v4.00002c1.33333="" 1.93333="" 2.66667="" 2.66669z\_="" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round/">
-          <path d="M14.6667" 4l8="" 8.66667l1.33333="" 4\_="" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round/"> </path>
-         </path>
-        </svg>
-        <a href="mailto:info@domain.com" class="c-footer__link">info@domain.com</a>
-       </li>
-       <li class="c-footer__item">
-        <svg width="16" height="16" viewBox="0" 0="" 16="" 16\_="" fill="none" xmlns="http://www.w3.org/2000/svg" class="c-footer__icon">
-         <path d="M14" 6.66669c14="" 11.3334="" 8="" 15.3334="" 15.3334c8="" 2="" 6.66669c2="" 5.07539="" 2.63214="" 3.54926="" 3.75736="" 2.42405c4.88258="" 1.29883="" 6.4087="" 0.666687="" 0.666687c9.5913="" 11.1174="" 12.2426="" 2.42405c13.3679="" 14="" 6.66669z\_="" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round/">
-          <circle cx="8" cy="6.66669" r="2" stroke="currentColor" stroke-width="1.5/"> </circle>
-         </path>
-        </svg>
-        <span class="c-footer__text">Friedrichstraße 127, 10117 Berlin, Deutschland</span>
-       </li>
-      </ul>
-     </div>
+      <div class="dr-footer-nav-block" aria-label="Footer navigation">
+        <div class="dr-footer-nav-section">
+          <h2 class="dr-footer-heading">Navigate</h2>
+          <ul class="dr-footer-nav-list">
+            <li class="dr-footer-nav-item"><a class="dr-footer-nav-link" href="./index.html">Home</a></li>
+            <li class="dr-footer-nav-item"><a class="dr-footer-nav-link" href="./about.html">About</a></li>
+            <li class="dr-footer-nav-item"><a class="dr-footer-nav-link" href="./contact.html">Contact</a></li>
+            <li class="dr-footer-nav-item"><a class="dr-footer-nav-link" href="./gdpr-rights.html">Gdpr rights</a></li>
+            <li class="dr-footer-nav-item"><a class="dr-footer-nav-link" href="./impressum.html">Impressum</a></li>
+            <li class="dr-footer-nav-item"><a class="dr-footer-nav-link" href="./services.html">Services</a></li>
+            <li class="dr-footer-nav-item"><a class="dr-footer-nav-link" href="./team.html">Team</a></li>
+          </ul>
+        </div>
+        <div class="dr-footer-legal-section" aria-label="Legal links">
+          <h2 class="dr-footer-heading">Legal</h2>
+          <ul class="dr-footer-legal-list">
+            <li class="dr-footer-legal-item"><a class="dr-footer-legal-link" href="./cookie_policy.html">Cookie Policy</a></li>
+            <li class="dr-footer-legal-item"><a class="dr-footer-legal-link" href="./impressum.html">Impressum</a></li>
+            <li class="dr-footer-legal-item"><a class="dr-footer-legal-link" href="./privacy.html">Privacy</a></li>
+            <li class="dr-footer-legal-item"><a class="dr-footer-legal-link" href="./services.html">Services</a></li>
+            <li class="dr-footer-legal-item"><a class="dr-footer-legal-link" href="./terms_and_conditions.html">Terms And Conditions</a></li>
+            <li class="dr-footer-legal-item"><a class="dr-footer-legal-link" href="./terms_of_services.html">Terms Of Services</a></li>
+          </ul>
+        </div>
+      </div>
     </div>
-    <hr class="c-footer__divider">
-    <div class="row" align-items-center\_="">
-     <div class="col-12" col-md-6\_="">
-      <p class="c-footer__copyright">© 2025 DuftKultur. Alle Rechte vorbehalten.</p>
-     </div>
-     <div class="col-12" col-md-6\_="">
-      <ul class="c-footer__legal">
-       <li class="c-footer__legal-item"><a href="privacy.html" class="c-footer__link">Datenschutz</a></li>
-       <li class="c-footer__legal-item"><a href="terms_and_conditions.html" class="c-footer__link">AGB</a></li>
-       <li class="c-footer__legal-item"><a href="terms_of_services.html" class="c-footer__link">Nutzungsbedingungen</a></li>
-       <li class="c-footer__legal-item"><a href="cookie_policy.html" class="c-footer__link">Cookie-Richtlinie</a></li>
-       <li class="c-footer__legal-item"><a href="gdpr-rights.html" class="c-footer__link">DSGVO-Rechte</a></li>
-       <li class="c-footer__legal-item"><a href="impressum.html" class="c-footer__link">Impressum</a></li>
-      </ul>
-     </div>
+    <div class="dr-footer-meta">
+      <p class="dr-footer-meta-text">© <span class="dr-footer-meta-brand">domain</span>. All rights reserved.</p>
     </div>
-   </div>
-  </footer>
+  </div>
+</footer>
   <script src="script.js" defer=""></script>
  
+  <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+  <script>
+if (typeof AOS !== "undefined" && !window.__AOS_INITIALIZED__) {
+  AOS.init({ once: true, duration: 700, easing: "ease-out-cubic" });
+  window.__AOS_INITIALIZED__ = true;
+}
+</script>
+<script src="./header-footer.js"></script>
+<script src="./consent.js"></script>
 </body></html>
